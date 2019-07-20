@@ -2,23 +2,23 @@ Libft - базовая библиотека для проектов в "[Шко�
 
 Вот список дополнительных функций библиотеки:
 
-* ### unsigned long long int ft_atoi_llu(char *str);
+### unsigned long long int ft_atoi_llu(char *str);
 
 _То же, что обычная ft_atoi(), но возвращающая тип unsigned long long int. По понятным причинам, не предназначена для работы с отрицательными числами._
 
-* ### size_t ft_bits_copy(void *src, void *dst, size_t amount, size_t begin)
+### size_t ft_bits_copy(void *src, void *dst, size_t amount, size_t begin)
 
 _Копирует amount битов начиная с бита под номером begin из src в dst._
 
-* ### void ft_bits_filler(void *mem, size_t begin, size_t amount, unsigned char value)
+### void ft_bits_filler(void *mem, size_t begin, size_t amount, unsigned char value)
 
 _Заполняет в области памяти mem amount бит значением value начиная с бита под номером begin. Value не может принимать иных значений, кроме 0 и 1._
 
-* ### char *ft_bits_listing(void *mem, size_t num_bytes)
+### char *ft_bits_listing(void *mem, size_t num_bytes)
 
 _Возвращает строку, в которой каждый символ будет соответствовать одному биту памяти из области mem. Распечатывает таким образом num_bytes байт. _
 
-* ### void ft_bits_print(void *mem, size_t num_bytes)
+### void ft_bits_print(void *mem, size_t num_bytes)
 
 _То же, что ft_bits_listing(), но строку в итоге не возвращает, а распечатывает._
 
