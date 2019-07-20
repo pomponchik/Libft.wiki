@@ -2,8 +2,8 @@ Libft - базовая библиотека для проектов в "[Шко�
 
 Вот список дополнительных функций библиотеки:
 
-**unsigned long long int ft_atoi_llu(char *str);**
+* **unsigned long long int ft_atoi_llu(char *str);**
 
-_То же, что обычная ft_atoi(), но возвращающая тип unsigned long long int. По понятным причинам, не предназначена для работы с отрицательными числами._
+* _То же, что обычная ft_atoi(), но возвращающая тип unsigned long long int. По понятным причинам, не предназначена для работы с отрицательными числами._
 
 **t_two_list *ft_binary_lstseaconb(t_two_list *alst, void *to_search)**
