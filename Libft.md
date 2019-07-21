@@ -109,4 +109,28 @@ _Если бит под номером num_bit равен 0, возвращае�
 ### char *ft_itoa_long_long(long long int n);
 ### char *ft_itoa_llu(unsigned long long int num);
 
-Перевод в строки чисел с типами long int, long long int и unsigned long long int соответственно. 
+Перевод в строки чисел с типами long int, long long int и unsigned long long int соответственно.
+
+### void *ft_jump(void *pointer, size_t n);
+
+Возвращает указатель pointer, смещенный на n байт. Есть защита от входящего NULL и целочисленного переполнения переменной pointer. Может "прыгать" только вперед.
+
+### void *ft_jump_pointer_to_n(void *pointer, int n);
+
+То же, что ft_jump(), но может прыгать также и назад, т. к. n представлено знаковым типом. Нет защиты от целочисленного переполнения. 
+
+### char *ft_letter_replacement(char *str, char previous, char new);
+
+В строке str заменяет все встреченные символы previous на new.
+
+### size_t ft_lst_all_content_size(t_list *lst);
+
+Возвращает совокупный размер всех элементов связного списка в байтах. Сумма всех content_size'ов.
+
+### size_t ft_lst_chain_len(t_list *begin);
+
+Возвращает число элементов связного списка begin. 
+
+### t_list *ft_lst_copy_chain(t_list *lst);
+
+Возвращает новый связный список, у которого содержимое которого полностью скопировано с lst. В каждую ячейку нового списка копирует content_size байт из content старого списка.
